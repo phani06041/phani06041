@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://phani06041.github.io/"><img src="https://img.shields.io/badge/Portfolio-phani06041.github.io-FFE45C?style=for-the-badge&logo=googlechrome&logoColor=17143F" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mphani"><img src="https://img.shields.io/badge/LinkedIn-mphani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:phanindra.maddipatla@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-00C6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=phani06041&label=Profile%20views&color=302b63&style=for-the-badge" alt="Profile views" />
   <a href="https://github.com/phani06041?tab=followers"><img src="https://img.shields.io/github/followers/phani06041?label=Followers&style=for-the-badge&color=0f0c29&logo=github" alt="Followers" /></a>
@@ -38,7 +39,8 @@ class Phanindra:
 - 🩸 Built **Blood Bridge** to turn WhatsApp blood forwards into verified, closed-loop requests
 - 🕵️ Made a **self-privacy scanner** that maps your public digital footprint
 - 🚦 Taught an agent to time the signals at **Silk Board** — it rewrote its own playbook from **38 → 96**
-- 🏆 Regular at hackathons — I like a deadline and a hard problem
+- 🛡️ Built **SafeLink**, a scam-link checker that opens links in an isolated cloud browser and explains its verdict
+- 🏆 **Runner-up (TrueForge) + Best of the Day** at Stranger Builds 2026 — I like a deadline and a hard problem
 - 🤝 Open to collaborations on AI, agents and open source
 
 <!-- ════════════════════════  PROJECTS  ════════════════════════ -->
